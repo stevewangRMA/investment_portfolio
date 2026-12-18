@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "currency": "USD",
   "series": [
-    {
-      "date": "2025-12-16",
-      "nav": 85001.45
-    },
     {
       "date": "2025-12-17",
       "nav": 83481.23
@@ -1056,6 +1052,10 @@
     {
       "date": "2026-12-16",
       "nav": 101833.84
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 109560.15
     }
   ],
   "positions": [
@@ -1063,91 +1063,91 @@
       "symbol": "LITE",
       "name": "LUMENTUM HOLDINGS INC",
       "qty": 40.0,
-      "price": 630.44,
-      "value": 25217.6,
-      "pnl": -5795.38,
-      "pnlPct": -18.69
+      "price": 699.42,
+      "value": 27976.8,
+      "pnl": -3036.18,
+      "pnlPct": -9.79
     },
     {
       "symbol": "MRVL",
       "name": "MARVELL TECHNOLOGY INC",
       "qty": 127.0,
-      "price": 159.15,
-      "value": 20212.05,
-      "pnl": 1638.78,
-      "pnlPct": 8.82
+      "price": 176.685,
+      "value": 22439.0,
+      "pnl": 3865.73,
+      "pnlPct": 20.81
     },
     {
       "symbol": "PM",
       "name": "PHILIP MORRIS INTERNATIONAL",
       "qty": 80.0,
-      "price": 177.11,
-      "value": 14168.8,
-      "pnl": -747.53,
-      "pnlPct": -5.01
+      "price": 178.92,
+      "value": 14313.6,
+      "pnl": -602.73,
+      "pnlPct": -4.04
     },
     {
       "symbol": "GOOG",
       "name": "ALPHABET INC-CL C",
       "qty": 50.0,
-      "price": 261.96,
-      "value": 13098.0,
-      "pnl": -2182.2,
-      "pnlPct": -14.28
+      "price": 275.29,
+      "value": 13764.5,
+      "pnl": -1515.7,
+      "pnlPct": -9.92
     },
     {
       "symbol": "QQQ",
       "name": "INVESCO QQQ TRUST SERIES 1",
       "qty": 16.0,
-      "price": 638.94,
-      "value": 10223.04,
-      "pnl": -488.81,
-      "pnlPct": -4.56
+      "price": 667.39,
+      "value": 10678.24,
+      "pnl": -33.61,
+      "pnlPct": -0.31
     },
     {
       "symbol": "SNDK",
       "name": "SANDISK CORP",
       "qty": 64.0,
-      "price": 92.01,
-      "value": 5888.64,
-      "pnl": -5571.21,
-      "pnlPct": -48.62
+      "price": 96.55,
+      "value": 6179.2,
+      "pnl": -5280.65,
+      "pnlPct": -46.08
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA CORP",
       "qty": 40.0,
-      "price": 123.28,
-      "value": 4931.2,
-      "pnl": -181.75,
-      "pnlPct": -3.55
+      "price": 137.77,
+      "value": 5510.8,
+      "pnl": 397.85,
+      "pnlPct": 7.78
     },
     {
       "symbol": "ANT",
       "name": "ANTHROPIC PBC-CL A",
       "qty": 30.0,
-      "price": 131.4,
-      "value": 3942.0,
-      "pnl": 1137.81,
-      "pnlPct": 40.58
+      "price": 137.5,
+      "value": 4125.0,
+      "pnl": 1320.81,
+      "pnlPct": 47.1
     },
     {
       "symbol": "NBIS",
       "name": "NEBIUS GROUP NV",
       "qty": 25.0,
-      "price": 93.4,
-      "value": 2335.0,
-      "pnl": -4179.68,
-      "pnlPct": -64.16
+      "price": 102.34,
+      "value": 2558.5,
+      "pnl": -3956.18,
+      "pnlPct": -60.73
     },
     {
       "symbol": "VCX",
       "name": "FUNDRISE INNOVATION FUND LLC",
       "qty": 100.0,
-      "price": 16.13,
-      "value": 1613.0,
-      "pnl": -7413.31,
-      "pnlPct": -82.13
+      "price": 18.1,
+      "value": 1810.0,
+      "pnl": -7216.31,
+      "pnlPct": -79.95
     }
   ]
 }
